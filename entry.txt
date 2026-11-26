@@ -1,0 +1,1 @@
+The tests are green because they only check the happy path, and this app has never once been happy.
